@@ -1,0 +1,46 @@
+152.58.86.232 - - [02/Aug/2025:06:35:53 +0000] "GET / HTTP/1.1" 304 0 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36" "-"
+152.58.86.232 - - [02/Aug/2025:06:35:54 +0000] "GET / HTTP/1.1" 304 0 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36" "-"
+2025/08/02 06:41:05 [notice] 1#1: signal 1 (SIGHUP) received, reconfiguring
+2025/08/02 06:41:05 [notice] 1#1: reconfiguring
+2025/08/02 06:41:05 [notice] 1#1: using the "epoll" event method
+2025/08/02 06:41:05 [notice] 1#1: start worker processes
+2025/08/02 06:41:05 [notice] 1#1: start worker process 33
+2025/08/02 06:41:05 [notice] 1#1: start worker process 34
+2025/08/02 06:41:05 [notice] 32#32: gracefully shutting down
+2025/08/02 06:41:05 [notice] 31#31: gracefully shutting down
+2025/08/02 06:41:05 [notice] 32#32: exiting
+2025/08/02 06:41:05 [notice] 31#31: exiting
+2025/08/02 06:41:05 [notice] 32#32: exit
+2025/08/02 06:41:05 [notice] 31#31: exit
+2025/08/02 06:41:05 [notice] 1#1: signal 17 (SIGCHLD) received from 31
+2025/08/02 06:41:05 [notice] 1#1: worker process 31 exited with code 0
+2025/08/02 06:41:05 [notice] 1#1: signal 29 (SIGIO) received
+2025/08/02 06:41:05 [notice] 1#1: signal 17 (SIGCHLD) received from 32
+2025/08/02 06:41:05 [notice] 1#1: worker process 32 exited with code 0
+2025/08/02 06:41:05 [notice] 1#1: signal 29 (SIGIO) received
+152.32.168.34 - - [02/Aug/2025:06:56:38 +0000] "" 400 0 "-" "-" "-"
+152.32.168.34 - - [02/Aug/2025:06:56:40 +0000] "GET / HTTP/1.1" 200 2182 "-" "curl/7.29.0" "-"
+152.32.168.34 - - [02/Aug/2025:06:56:41 +0000] "\x16\x03\x01\x00\xF2\x01\x00\x00\xEE\x03\x03\x86%5EZ\x5C\x8D\xCE2\xD2\xF2DoO\xD1\xA9JCXV\xF6`\xC9C\x9B`I\xD3\x15b\x15D ws\x9A\x22\xB5\x9F\xFE\xF9\x12F\xE3\xCA$\x80@i\x0F\xB5\x95U\xB3\xCAV\xF7\xE1\x93\x88\x90$u\xE62\x00&\xC0+\xC0/\xC0,\xC00\xCC\xA9\xCC\xA8\xC0\x09\xC0\x13\xC0" 400 157 "-" "-" "-"
+152.32.168.34 - - [02/Aug/2025:06:56:41 +0000] "t3 12.1.2" 400 157 "-" "-" "-"
+118.194.251.101 - - [02/Aug/2025:06:57:18 +0000] "GET / HTTP/1.1" 200 2182 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/549.44 (KHTML, like Gecko) Chrome/84.0.1747 Safari/537.36" "-"
+118.194.251.101 - - [02/Aug/2025:06:57:18 +0000] "GET /favicon.ico HTTP/1.1" 200 3870 "-" "Go-http-client/1.1" "-"
+118.194.251.101 - - [02/Aug/2025:06:57:18 +0000] "GET /static/js/main.62bd5c5f.chunk.js HTTP/1.1" 200 5827 "-" "Go-http-client/1.1" "-"
+118.194.251.101 - - [02/Aug/2025:06:57:19 +0000] "GET /static/js/2.0360e175.chunk.js HTTP/1.1" 200 344954 "-" "Go-http-client/1.1" "-"
+118.194.251.101 - - [02/Aug/2025:06:57:19 +0000] "GET /robots.txt HTTP/1.1" 404 153 "-" "Go-http-client/1.1" "-"
+2025/08/02 06:57:19 [error] 33#33: *24 open() "/usr/share/nginx/html/robots.txt" failed (2: No such file or directory), client: 118.194.251.101, server: localhost, request: "GET /robots.txt HTTP/1.1", host: "13.209.9.35:8000"
+2025/08/02 06:57:19 [error] 33#33: *25 open() "/usr/share/nginx/html/sitemap.xml" failed (2: No such file or directory), client: 118.194.251.101, server: localhost, request: "GET /sitemap.xml HTTP/1.1", host: "13.209.9.35:8000"
+118.194.251.101 - - [02/Aug/2025:06:57:19 +0000] "GET /sitemap.xml HTTP/1.1" 404 153 "-" "Go-http-client/1.1" "-"
+152.58.86.232 - - [02/Aug/2025:06:58:04 +0000] "GET /static/css/main.5d41ca5f.chunk.css HTTP/1.1" 304 0 "http://13.209.9.35:8000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36" "-"
+152.58.86.232 - - [02/Aug/2025:06:58:04 +0000] "GET /static/js/2.0360e175.chunk.js HTTP/1.1" 304 0 "http://13.209.9.35:8000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36" "-"
+152.58.86.232 - - [02/Aug/2025:06:58:04 +0000] "GET /static/js/main.62bd5c5f.chunk.js HTTP/1.1" 304 0 "http://13.209.9.35:8000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36" "-"
+2025/08/02 06:59:10 [notice] 1#1: signal 3 (SIGQUIT) received, shutting down
+2025/08/02 06:59:10 [notice] 33#33: gracefully shutting down
+2025/08/02 06:59:10 [notice] 33#33: exiting
+2025/08/02 06:59:10 [notice] 33#33: exit
+2025/08/02 06:59:10 [notice] 34#34: gracefully shutting down
+2025/08/02 06:59:10 [notice] 34#34: exiting
+2025/08/02 06:59:10 [notice] 34#34: exit
+2025/08/02 06:59:10 [notice] 1#1: signal 17 (SIGCHLD) received from 34
+2025/08/02 06:59:10 [notice] 1#1: worker process 33 exited with code 0
+2025/08/02 06:59:10 [notice] 1#1: worker process 34 exited with code 0
+2025/08/02 06:59:10 [notice] 1#1: exit

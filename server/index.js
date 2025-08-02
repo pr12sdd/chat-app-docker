@@ -9,9 +9,19 @@ const router = require('./router');
 
 const app = express();
 const server = http.createServer(app);
-const io = socketio(server);
+const io = socketio(server,{
+  cors: {
+    origin: 'http://13.209.9.35:8000', // Allow your client’s origin
+    methods: ['GET', 'POST'],
+    credentials: true
+  }
+});
 
-app.use(cors());
+app.use(cors({
+  origin: 'http://13.209.9.35:8000', // Allow your client’s origin
+  methods: ['GET', 'POST'], // Allow necessary methods
+  credentials: true // If your app uses cookies or authentication
+}));
 app.use(router);
 
 io.on('connect', (socket) => {
